@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RhythmUp — Школа танцев</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-icon"><i class="fas fa-music"></i></span>
+      RhythmUp
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="directions.html">Направления</a></li>
+        <li class="nav-item"><a class="nav-link" href="#schedule">Расписание</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+      </ul>
+      <a href="#" class="btn btn-accent ms-3" data-bs-toggle="modal" data-bs-target="#enrollModal">
+        Записаться
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-7">
+        <p class="hero-sub">Добро пожаловать в</p>
+        <h1 class="hero-title">Школу<br><span>Танцев</span><br>RhythmUp</h1>
+        <p class="hero-desc">Откройте в себе ритм. Более 12 направлений для детей и взрослых — от классического балета до уличных стилей.</p>
+        <div class="hero-btns">
+          <a href="directions.html" class="btn btn-accent btn-lg me-3">Все направления</a>
+          <a href="#schedule" class="btn btn-outline-light btn-lg">Расписание</a>
+        </div>
+        <div class="hero-stats mt-5">
+          <div class="stat-item">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">направлений</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">8</span>
+            <span class="stat-label">залов</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">учеников</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights py-5">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fas fa-trophy"></i></div>
+          <h5>Профессиональные педагоги</h5>
+          <p>Наши тренеры — победители международных конкурсов с опытом работы от 10 лет.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fas fa-child"></i></div>
+          <h5>Для всех возрастов</h5>
+          <p>Группы от 4 лет до 60+. Найдём подходящее направление и уровень для каждого.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fas fa-star"></i></div>
+          <h5>Современные залы</h5>
+          <p>8 просторных залов с зеркалами, профессиональным паркетом и звуковой системой.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="schedule-section py-5">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <p class="section-sub">Актуальное</p>
+      <h2 class="section-title">Расписание занятий</h2>
+      <p class="section-desc">Занятия проходят в удобное для вас время. Выберите день и запишитесь онлайн.</p>
+    </div>
+
+    <!-- Day tabs -->
+    <ul class="nav schedule-tabs justify-content-center mb-4" id="scheduleTabs">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#mon">Пн</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tue">Вт</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#wed">Ср</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#thu">Чт</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#fri">Пт</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#sat">Сб</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#sun">Вс</button></li>
+    </ul>
+
+    <div class="tab-content">
+      <!-- MONDAY -->
+      <div class="tab-pane fade show active" id="mon">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">09:00–10:30</span></td>
+                <td><span class="dir-tag ballet">Классический балет</span></td>
+                <td>Зал 1</td>
+                <td>Смирнова А.В.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">10:00–11:00</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">12:00–13:30</span></td>
+                <td><span class="dir-tag contemp">Contemporary</span></td>
+                <td>Зал 2</td>
+                <td>Петрова И.Н.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">18:00–19:00</span></td>
+                <td><span class="dir-tag latina">Латина</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">19:00–20:30</span></td>
+                <td><span class="dir-tag ballet">Стретчинг</span></td>
+                <td>Зал 5</td>
+                <td>Новикова Е.С.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">20:00–21:30</span></td>
+                <td><span class="dir-tag hiphop">Breakdance</span></td>
+                <td>Зал 3</td>
+                <td>Волков А.Ю.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TUESDAY -->
+      <div class="tab-pane fade" id="tue">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">10:00–11:30</span></td>
+                <td><span class="dir-tag ballet">Детский балет</span></td>
+                <td>Зал 1</td>
+                <td>Смирнова А.В.</td>
+                <td><span class="level beginner">4–7 лет</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00–12:00</span></td>
+                <td><span class="dir-tag latina">Сальса</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">17:00–18:30</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level adv">Продвинутый</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">19:00–20:00</span></td>
+                <td><span class="dir-tag contemp">Contemporary</span></td>
+                <td>Зал 2</td>
+                <td>Петрова И.Н.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- WEDNESDAY -->
+      <div class="tab-pane fade" id="wed">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">09:00–10:30</span></td>
+                <td><span class="dir-tag ballet">Классический балет</span></td>
+                <td>Зал 1</td>
+                <td>Смирнова А.В.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00–12:00</span></td>
+                <td><span class="dir-tag hiphop">Breakdance</span></td>
+                <td>Зал 3</td>
+                <td>Волков А.Ю.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">18:00–19:30</span></td>
+                <td><span class="dir-tag latina">Бачата</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">19:00–20:30</span></td>
+                <td><span class="dir-tag contemp">Джаз-фанк</span></td>
+                <td>Зал 2</td>
+                <td>Орлова К.П.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">20:30–22:00</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level adv">Продвинутый</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- THURSDAY -->
+      <div class="tab-pane fade" id="thu">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">10:00–11:30</span></td>
+                <td><span class="dir-tag ballet">Стретчинг</span></td>
+                <td>Зал 5</td>
+                <td>Новикова Е.С.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">12:00–13:00</span></td>
+                <td><span class="dir-tag latina">Латина</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">17:30–19:00</span></td>
+                <td><span class="dir-tag contemp">Contemporary</span></td>
+                <td>Зал 2</td>
+                <td>Петрова И.Н.</td>
+                <td><span class="level adv">Продвинутый</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">19:00–20:30</span></td>
+                <td><span class="dir-tag hiphop">Popping</span></td>
+                <td>Зал 3</td>
+                <td>Волков А.Ю.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- FRIDAY -->
+      <div class="tab-pane fade" id="fri">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">09:00–10:30</span></td>
+                <td><span class="dir-tag ballet">Классический балет</span></td>
+                <td>Зал 1</td>
+                <td>Смирнова А.В.</td>
+                <td><span class="level adv">Продвинутый</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00–12:00</span></td>
+                <td><span class="dir-tag latina">Сальса</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">17:00–18:30</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level beginner">Начинающий</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">18:30–20:00</span></td>
+                <td><span class="dir-tag contemp">Джаз-фанк</span></td>
+                <td>Зал 2</td>
+                <td>Орлова К.П.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">20:00–21:30</span></td>
+                <td><span class="dir-tag hiphop">Breakdance</span></td>
+                <td>Зал 3</td>
+                <td>Волков А.Ю.</td>
+                <td><span class="level adv">Продвинутый</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SATURDAY -->
+      <div class="tab-pane fade" id="sat">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">10:00–11:30</span></td>
+                <td><span class="dir-tag ballet">Детский балет</span></td>
+                <td>Зал 1</td>
+                <td>Смирнова А.В.</td>
+                <td><span class="level beginner">4–10 лет</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00–12:30</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop Kids</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level beginner">8–14 лет</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">12:00–13:30</span></td>
+                <td><span class="dir-tag latina">Бачата</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">14:00–15:30</span></td>
+                <td><span class="dir-tag contemp">Contemporary</span></td>
+                <td>Зал 2</td>
+                <td>Петрова И.Н.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">16:00–17:30</span></td>
+                <td><span class="dir-tag ballet">Стретчинг</span></td>
+                <td>Зал 5</td>
+                <td>Новикова Е.С.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SUNDAY -->
+      <div class="tab-pane fade" id="sun">
+        <div class="table-responsive">
+          <table class="table schedule-table">
+            <thead>
+              <tr><th>Время</th><th>Направление</th><th>Зал</th><th>Педагог</th><th>Уровень</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">10:00–12:00</span></td>
+                <td><span class="dir-tag latina">Латина (интенсив)</span></td>
+                <td>Зал 4</td>
+                <td>Гарсиа М.Р.</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00–13:00</span></td>
+                <td><span class="dir-tag hiphop">Hip-Hop (интенсив)</span></td>
+                <td>Зал 3</td>
+                <td>Козлов Д.М.</td>
+                <td><span class="level mid">Средний</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">14:00–15:30</span></td>
+                <td><span class="dir-tag contemp">Открытый мастер-класс</span></td>
+                <td>Зал 2</td>
+                <td>Приглашённый педагог</td>
+                <td><span class="level all">Все уровни</span></td>
+                <td><button class="btn btn-sm btn-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <p class="legend-text">
+        <span class="dir-tag ballet">Балет / Стретч</span>
+        <span class="dir-tag hiphop ms-2">Уличные стили</span>
+        <span class="dir-tag contemp ms-2">Contemporary / Jazz</span>
+        <span class="dir-tag latina ms-2">Латина</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section py-5">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <p class="section-sub">Прозрачно и честно</p>
+      <h2 class="section-title">Абонементы</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="price-card">
+          <div class="price-head">
+            <h5>Пробный</h5>
+            <div class="price-num">Бесплатно</div>
+            <p>первое занятие</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> 1 занятие по выбору</li>
+            <li><i class="fas fa-check"></i> Любое направление</li>
+            <li><i class="fas fa-check"></i> Без регистрации</li>
+          </ul>
+          <button class="btn btn-outline-accent w-100" data-bs-toggle="modal" data-bs-target="#enrollModal">Попробовать</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="price-card featured">
+          <div class="price-badge">Популярный</div>
+          <div class="price-head">
+            <h5>Стандарт</h5>
+            <div class="price-num">2 900 <span>₽/мес</span></div>
+            <p>8 занятий в месяц</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> 2 занятия в неделю</li>
+            <li><i class="fas fa-check"></i> Одно направление</li>
+            <li><i class="fas fa-check"></i> Перенос занятий</li>
+          </ul>
+          <button class="btn btn-accent w-100" data-bs-toggle="modal" data-bs-target="#enrollModal">Выбрать</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="price-card">
+          <div class="price-head">
+            <h5>Безлимит</h5>
+            <div class="price-num">4 500 <span>₽/мес</span></div>
+            <p>неограниченно</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> Все занятия без ограничений</li>
+            <li><i class="fas fa-check"></i> Все направления</li>
+            <li><i class="fas fa-check"></i> Приоритетная запись</li>
+          </ul>
+          <button class="btn btn-outline-accent w-100" data-bs-toggle="modal" data-bs-target="#enrollModal">Выбрать</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts" class="contacts-section py-5">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-md-6">
+        <p class="section-sub">Мы рядом</p>
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Адрес</strong>
+            <p>ул. Ленина, 42, 3-й этаж<br>м. Центральная, 5 мин пешком</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Телефон</strong>
+            <p>+7 (999) 123-45-67</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>Режим работы</strong>
+            <p>Пн–Пт: 09:00–22:00<br>Сб–Вс: 10:00–18:00</p>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn"><i class="fab fa-vk"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-telegram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="contact-form-card">
+          <h5>Задайте вопрос</h5>
+          <div class="mb-3">
+            <label class="form-label">Ваше имя</label>
+            <input type="text" class="form-control custom-input" placeholder="Иван Иванов">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Телефон</label>
+            <input type="tel" class="form-control custom-input" placeholder="+7 (___) ___-__-__">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Сообщение</label>
+            <textarea class="form-control custom-input" rows="3" placeholder="Интересует направление..."></textarea>
+          </div>
+          <button class="btn btn-accent w-100">Отправить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <i class="fas fa-music me-2"></i> RhythmUp
+        </div>
+        <p class="footer-desc">Школа танцев для тех, кто хочет двигаться, развиваться и получать удовольствие.</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Навигация</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="directions.html">Направления</a></li>
+          <li><a href="#schedule">Расписание</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Подписка на новости</h6>
+        <p class="footer-desc">Акции, новые группы и события — первым.</p>
+        <div class="input-group footer-subscribe">
+          <input type="email" class="form-control" placeholder="Ваш e-mail">
+          <button class="btn btn-accent">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 RhythmUp. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL: Enroll -->
+<div class="modal fade" id="enrollModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-dark">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="fas fa-music me-2"></i>Запись на занятие</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label class="form-label">Имя</label>
+          <input type="text" class="form-control custom-input" placeholder="Ваше имя">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Телефон</label>
+          <input type="tel" class="form-control custom-input" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Направление</label>
+          <select class="form-select custom-input">
+            <option value="">Выберите направление</option>
+            <option>Классический балет</option>
+            <option>Hip-Hop</option>
+            <option>Contemporary</option>
+            <option>Латина / Сальса / Бачата</option>
+            <option>Breakdance</option>
+            <option>Джаз-фанк</option>
+            <option>Стретчинг</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Удобное время</label>
+          <select class="form-select custom-input">
+            <option value="">Выберите время</option>
+            <option>Утро (09:00–12:00)</option>
+            <option>День (12:00–17:00)</option>
+            <option>Вечер (17:00–22:00)</option>
+          </select>
+        </div>
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="agreeCheck">
+          <label class="form-check-label" for="agreeCheck">Согласен с обработкой персональных данных</label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-accent w-100">Записаться</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+
+  // Navbar shrink on scroll
+  window.addEventListener('scroll', () => {
+    document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 60);
+  });
+</script>
+</body>
+</html>

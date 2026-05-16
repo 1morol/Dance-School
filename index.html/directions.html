@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Направления — RhythmUp</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-icon"><i class="fas fa-music"></i></span>
+      RhythmUp
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+        <li class="nav-item"><a class="nav-link active" href="directions.html">Направления</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#schedule">Расписание</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакты</a></li>
+      </ul>
+      <a href="#" class="btn btn-accent ms-3" data-bs-toggle="modal" data-bs-target="#enrollModal">
+        Записаться
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <h1 class="page-hero-title">Наши <span>направления</span></h1>
+    <p>Найдите свой танец — от классики до современных уличных стилей</p>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active">Направления</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<section class="filter-section py-4">
+  <div class="container">
+    <ul class="nav filter-tabs justify-content-center" id="dirFilter">
+      <li class="nav-item"><button class="nav-link active" data-filter="all">Все</button></li>
+      <li class="nav-item"><button class="nav-link" data-filter="classic">Классика</button></li>
+      <li class="nav-item"><button class="nav-link" data-filter="street">Улица</button></li>
+      <li class="nav-item"><button class="nav-link" data-filter="latin">Латина</button></li>
+      <li class="nav-item"><button class="nav-link" data-filter="modern">Современный</button></li>
+      <li class="nav-item"><button class="nav-link" data-filter="kids">Дети</button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- DIRECTIONS GRID -->
+<section class="directions-section py-4">
+  <div class="container">
+    <div class="row g-4" id="directionsGrid">
+
+      <!-- BALLET -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="classic kids">
+        <div class="dir-card">
+          <div class="dir-card-img ballet-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">4+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-skating"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip">Классика</span>
+              <span class="tag-chip">Дети</span>
+            </div>
+            <h4 class="dir-card-title">Классический балет</h4>
+            <p class="dir-card-desc">Основа всех танцевальных направлений. Развивает осанку, гибкость, координацию и музыкальность. Группы для детей от 4 лет и для взрослых без ограничений.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60–90 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный, средний, продвинутый</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Смирнова А.В.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HIP-HOP -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="street">
+        <div class="dir-card">
+          <div class="dir-card-img hiphop-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">8+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-headphones"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-street">Улица</span>
+            </div>
+            <h4 class="dir-card-title">Hip-Hop</h4>
+            <p class="dir-card-desc">Энергичный городской стиль, объединяющий поппинг, локинг, фристайл. Раскрепощение, свобода движений и уличная культура в одном направлении.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный, средний, продвинутый</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Козлов Д.М.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTEMPORARY -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="modern">
+        <div class="dir-card">
+          <div class="dir-card-img contemp-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">14+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-wind"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-modern">Современный</span>
+            </div>
+            <h4 class="dir-card-title">Contemporary</h4>
+            <p class="dir-card-desc">Современная хореография, объединяющая техники балета, джаза и модерна. Выразительность, импровизация, работа с пространством и своим телом.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>90 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Все уровни</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Петрова И.Н.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SALSA -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="latin">
+        <div class="dir-card">
+          <div class="dir-card-img latina-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">16+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-fire"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-latin">Латина</span>
+            </div>
+            <h4 class="dir-card-title">Сальса</h4>
+            <p class="dir-card-desc">Зажигательный латиноамериканский танец с ярким ритмом. Парный и сольный форматы. Идеально подходит для тех, кто хочет двигаться легко и уверенно.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный, средний</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Гарсиа М.Р.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACHATA -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="latin">
+        <div class="dir-card">
+          <div class="dir-card-img bachata-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">16+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-heart"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-latin">Латина</span>
+            </div>
+            <h4 class="dir-card-title">Бачата</h4>
+            <p class="dir-card-desc">Страстный и чувственный парный танец родом из Доминиканы. Акцент на связи партнёров, плавности и эмоциональности движений.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60–90 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный, средний</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Гарсиа М.Р.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BREAKDANCE -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="street">
+        <div class="dir-card">
+          <div class="dir-card-img break-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">10+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-bolt"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-street">Улица</span>
+            </div>
+            <h4 class="dir-card-title">Breakdance</h4>
+            <p class="dir-card-desc">Акробатический уличный стиль: фризы, вращения, силовые элементы и ритмичные footwork. Развивает силу, выносливость и реакцию.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>90 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный, средний, продвинутый</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Волков А.Ю.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- JAZZ-FUNK -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="modern">
+        <div class="dir-card">
+          <div class="dir-card-img jazz-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">12+ лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-guitar"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-modern">Современный</span>
+            </div>
+            <h4 class="dir-card-title">Джаз-фанк</h4>
+            <p class="dir-card-desc">Яркий коммерческий стиль из музыкальных клипов и шоу. Чёткость движений, сексуальность и артистизм — именно то, что вы видите на сцене.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60–90 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Все уровни</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Орлова К.П.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STRETCHING -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="classic modern">
+        <div class="dir-card">
+          <div class="dir-card-img stretch-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">Все возрасты</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-spa"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip">Классика</span>
+              <span class="tag-chip chip-modern">Современный</span>
+            </div>
+            <h4 class="dir-card-title">Стретчинг</h4>
+            <p class="dir-card-desc">Растяжка и гибкость для всех направлений и уровней. Снимает мышечное напряжение, улучшает пластику и предотвращает травмы.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Все уровни</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Новикова Е.С.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- KIDS HIP-HOP -->
+      <div class="col-lg-4 col-md-6 dir-item" data-cat="kids street">
+        <div class="dir-card">
+          <div class="dir-card-img kidshh-bg">
+            <div class="dir-card-overlay">
+              <span class="dir-age-badge">8–14 лет</span>
+            </div>
+            <div class="dir-icon-wrap"><i class="fas fa-star"></i></div>
+          </div>
+          <div class="dir-card-body">
+            <div class="dir-card-tags">
+              <span class="tag-chip chip-street">Улица</span>
+              <span class="tag-chip">Дети</span>
+            </div>
+            <h4 class="dir-card-title">Hip-Hop Kids</h4>
+            <p class="dir-card-desc">Специальная программа для детей 8–14 лет. Уличный танец в игровом формате: развивает ритм, координацию, уверенность в себе.</p>
+            <div class="dir-details">
+              <div class="dir-detail-item">
+                <i class="fas fa-clock"></i>
+                <span>60 мин</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Начальный</span>
+              </div>
+              <div class="dir-detail-item">
+                <i class="fas fa-user"></i>
+                <span>Козлов Д.М.</span>
+              </div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3" data-bs-toggle="modal" data-bs-target="#enrollModal">Записаться</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEACHERS -->
+<section class="teachers-section py-5">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <p class="section-sub">Наша команда</p>
+      <h2 class="section-title">Педагоги</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-3 col-6">
+        <div class="teacher-card text-center">
+          <div class="teacher-avatar ballet-av"><i class="fas fa-user"></i></div>
+          <h6>Смирнова А.В.</h6>
+          <p>Классический балет<br><small>Опыт 15 лет</small></p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="teacher-card text-center">
+          <div class="teacher-avatar hiphop-av"><i class="fas fa-user"></i></div>
+          <h6>Козлов Д.М.</h6>
+          <p>Hip-Hop, Kids<br><small>Опыт 10 лет</small></p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="teacher-card text-center">
+          <div class="teacher-avatar contemp-av"><i class="fas fa-user"></i></div>
+          <h6>Петрова И.Н.</h6>
+          <p>Contemporary<br><small>Опыт 12 лет</small></p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="teacher-card text-center">
+          <div class="teacher-avatar latina-av"><i class="fas fa-user"></i></div>
+          <h6>Гарсиа М.Р.</h6>
+          <p>Латина, Сальса, Бачата<br><small>Опыт 18 лет</small></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section py-5">
+  <div class="container text-center">
+    <h2 class="cta-title">Ещё не выбрали направление?</h2>
+    <p class="cta-desc">Приходите на бесплатное пробное занятие — вместе найдём то, что подходит именно вам.</p>
+    <a href="#" class="btn btn-accent btn-lg" data-bs-toggle="modal" data-bs-target="#enrollModal">
+      Записаться на пробное занятие
+    </a>
+    <a href="index.html#schedule" class="btn btn-outline-light btn-lg ms-3">Посмотреть расписание</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <i class="fas fa-music me-2"></i> RhythmUp
+        </div>
+        <p class="footer-desc">Школа танцев для тех, кто хочет двигаться, развиваться и получать удовольствие.</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Навигация</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="directions.html">Направления</a></li>
+          <li><a href="index.html#schedule">Расписание</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Подписка на новости</h6>
+        <p class="footer-desc">Акции, новые группы и события — первым.</p>
+        <div class="input-group footer-subscribe">
+          <input type="email" class="form-control" placeholder="Ваш e-mail">
+          <button class="btn btn-accent">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 RhythmUp. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL: Enroll -->
+<div class="modal fade" id="enrollModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-dark">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="fas fa-music me-2"></i>Запись на занятие</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label class="form-label">Имя</label>
+          <input type="text" class="form-control custom-input" placeholder="Ваше имя">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Телефон</label>
+          <input type="tel" class="form-control custom-input" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Направление</label>
+          <select class="form-select custom-input">
+            <option value="">Выберите направление</option>
+            <option>Классический балет</option>
+            <option>Hip-Hop</option>
+            <option>Contemporary</option>
+            <option>Латина / Сальса / Бачата</option>
+            <option>Breakdance</option>
+            <option>Джаз-фанк</option>
+            <option>Стретчинг</option>
+          </select>
+        </div>
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="agreeCheck2">
+          <label class="form-check-label" for="agreeCheck2">Согласен с обработкой персональных данных</label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-accent w-100">Записаться</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Navbar shrink
+  window.addEventListener('scroll', () => {
+    document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Filter
+  const filterBtns = document.querySelectorAll('#dirFilter .nav-link');
+  const dirItems = document.querySelectorAll('.dir-item');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      dirItems.forEach(item => {
+        const cats = item.dataset.cat || '';
+        if (filter === 'all' || cats.includes(filter)) {
+          item.style.display = '';
+          item.style.animation = 'fadeInUp 0.4s ease';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
